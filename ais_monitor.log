@@ -264554,3 +264554,14 @@
 2026-11-29 17:22:20,056 - INFO - Saved positions, cleaned 176 old records
 2026-11-29 17:22:20,085 - INFO - Exported GeoJSON to out (trails: 186)
 2026-11-29 17:22:20,085 - INFO - No breaches detected
+2026-11-29 17:28:09,024 - INFO - Loaded geofence: piiratud
+2026-11-29 17:28:09,027 - INFO - Database ready: /home/runner/work/keri-ais-monitor/keri-ais-monitor/ais_trails.db
+2026-11-29 17:28:09,027 - INFO - --- Starting check ---
+2026-11-29 17:28:09,027 - INFO - Fetching vessel metadata...
+2026-11-29 17:28:09,339 - INFO - Loaded metadata for 884 vessels
+2026-11-29 17:28:09,340 - INFO - Fetching AIS data...
+2026-11-29 17:28:09,544 - INFO - Found 174 vessels in Gulf of Finland
+2026-11-29 17:28:09,559 - INFO - Saved positions, cleaned 180 old records
+2026-11-29 17:28:09,560 - WARNING - BREACH: KARILIN (MMSI 305779000) in restricted area (speed: 9.0 knots)
+2026-11-29 17:28:09,583 - INFO - Exported GeoJSON to out (trails: 186)
+2026-11-29 17:28:10,373 - INFO - Alert sent for MMSI 305779000
