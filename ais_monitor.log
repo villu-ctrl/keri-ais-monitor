@@ -288082,3 +288082,13 @@
 2026-12-14 10:32:24,164 - INFO - Saved positions, cleaned 180 old records
 2026-12-14 10:32:24,177 - INFO - Exported GeoJSON to out (trails: 187)
 2026-12-14 10:32:24,177 - INFO - No breaches detected
+2026-12-14 10:40:39,242 - INFO - Loaded geofence: piiratud
+2026-12-14 10:40:39,246 - INFO - Database ready: /home/runner/work/keri-ais-monitor/keri-ais-monitor/ais_trails.db
+2026-12-14 10:40:39,246 - INFO - --- Starting check ---
+2026-12-14 10:40:39,246 - INFO - Fetching vessel metadata...
+2026-12-14 10:40:39,391 - INFO - Loaded metadata for 728 vessels
+2026-12-14 10:40:39,392 - INFO - Fetching AIS data...
+2026-12-14 10:40:39,707 - INFO - Found 183 vessels in Gulf of Finland
+2026-12-14 10:40:39,721 - WARNING - BREACH: KREETE (MMSI 305967000) in restricted area (speed: 8.9 knots)
+2026-12-14 10:40:39,756 - INFO - Exported GeoJSON to out (trails: 187)
+2026-12-14 10:40:41,733 - INFO - Alert sent for MMSI 305967000
