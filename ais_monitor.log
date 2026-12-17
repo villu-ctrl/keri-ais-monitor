@@ -293074,3 +293074,14 @@
 2026-12-17 08:00:41,084 - INFO - Saved positions, cleaned 178 old records
 2026-12-17 08:00:41,106 - INFO - Exported GeoJSON to out (trails: 189)
 2026-12-17 08:00:41,106 - INFO - No breaches detected
+2026-12-17 08:15:27,783 - INFO - Loaded geofence: piiratud
+2026-12-17 08:15:27,788 - INFO - Database ready: /home/runner/work/keri-ais-monitor/keri-ais-monitor/ais_trails.db
+2026-12-17 08:15:27,788 - INFO - --- Starting check ---
+2026-12-17 08:15:27,788 - INFO - Fetching vessel metadata...
+2026-12-17 08:15:27,934 - INFO - Loaded metadata for 810 vessels
+2026-12-17 08:15:27,935 - INFO - Fetching AIS data...
+2026-12-17 08:15:28,014 - INFO - Found 178 vessels in Gulf of Finland
+2026-12-17 08:15:28,019 - INFO - Saved positions, cleaned 175 old records
+2026-12-17 08:15:28,020 - WARNING - BREACH: FINBO CARGO (MMSI 230685000) in restricted area (speed: 19.7 knots)
+2026-12-17 08:15:28,037 - INFO - Exported GeoJSON to out (trails: 189)
+2026-12-17 08:15:28,929 - INFO - Alert sent for MMSI 230685000
