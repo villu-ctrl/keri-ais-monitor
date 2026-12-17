@@ -294115,3 +294115,14 @@
 2026-12-17 19:57:15,258 - INFO - Saved positions, cleaned 169 old records
 2026-12-17 19:57:15,279 - INFO - Exported GeoJSON to out (trails: 178)
 2026-12-17 19:57:15,279 - INFO - No breaches detected
+2026-12-17 20:07:18,458 - INFO - Loaded geofence: piiratud
+2026-12-17 20:07:18,462 - INFO - Database ready: /home/runner/work/keri-ais-monitor/keri-ais-monitor/ais_trails.db
+2026-12-17 20:07:18,462 - INFO - --- Starting check ---
+2026-12-17 20:07:18,463 - INFO - Fetching vessel metadata...
+2026-12-17 20:07:18,560 - INFO - Loaded metadata for 791 vessels
+2026-12-17 20:07:18,561 - INFO - Fetching AIS data...
+2026-12-17 20:07:18,767 - INFO - Found 169 vessels in Gulf of Finland
+2026-12-17 20:07:18,776 - INFO - Saved positions, cleaned 169 old records
+2026-12-17 20:07:18,777 - WARNING - BREACH: INA LEHMANN (MMSI 304585000) in restricted area (speed: 11.5 knots)
+2026-12-17 20:07:18,805 - INFO - Exported GeoJSON to out (trails: 177)
+2026-12-17 20:07:20,295 - INFO - Alert sent for MMSI 304585000
