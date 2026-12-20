@@ -299957,3 +299957,14 @@
 2026-12-20 16:38:01,167 - INFO - Saved positions, cleaned 175 old records
 2026-12-20 16:38:01,190 - INFO - Exported GeoJSON to out (trails: 182)
 2026-12-20 16:38:01,190 - INFO - No breaches detected
+2026-12-20 16:44:15,976 - INFO - Loaded geofence: piiratud
+2026-12-20 16:44:15,983 - INFO - Database ready: /home/runner/work/keri-ais-monitor/keri-ais-monitor/ais_trails.db
+2026-12-20 16:44:15,983 - INFO - --- Starting check ---
+2026-12-20 16:44:15,983 - INFO - Fetching vessel metadata...
+2026-12-20 16:44:16,369 - INFO - Loaded metadata for 767 vessels
+2026-12-20 16:44:16,370 - INFO - Fetching AIS data...
+2026-12-20 16:44:16,839 - INFO - Found 169 vessels in Gulf of Finland
+2026-12-20 16:44:16,848 - INFO - Saved positions, cleaned 172 old records
+2026-12-20 16:44:16,848 - WARNING - BREACH: KLARIKA (MMSI 304958000) in restricted area (speed: 9.9 knots)
+2026-12-20 16:44:16,872 - INFO - Exported GeoJSON to out (trails: 182)
+2026-12-20 16:44:17,916 - INFO - Alert sent for MMSI 304958000
