@@ -307202,3 +307202,14 @@
 2026-12-24 11:42:15,046 - INFO - Saved positions, cleaned 180 old records
 2026-12-24 11:42:15,066 - INFO - Exported GeoJSON to out (trails: 195)
 2026-12-24 11:42:15,066 - INFO - No breaches detected
+2026-12-24 11:48:29,902 - INFO - Loaded geofence: piiratud
+2026-12-24 11:48:29,921 - INFO - Database ready: /home/runner/work/keri-ais-monitor/keri-ais-monitor/ais_trails.db
+2026-12-24 11:48:29,921 - INFO - --- Starting check ---
+2026-12-24 11:48:29,922 - INFO - Fetching vessel metadata...
+2026-12-24 11:48:30,205 - INFO - Loaded metadata for 775 vessels
+2026-12-24 11:48:30,206 - INFO - Fetching AIS data...
+2026-12-24 11:48:30,337 - INFO - Found 191 vessels in Gulf of Finland
+2026-12-24 11:48:30,446 - INFO - Saved positions, cleaned 181 old records
+2026-12-24 11:48:30,447 - WARNING - BREACH: FINNLAND (MMSI 255806250) in restricted area (speed: 10.3 knots)
+2026-12-24 11:48:30,471 - INFO - Exported GeoJSON to out (trails: 196)
+2026-12-24 11:48:31,163 - INFO - Alert sent for MMSI 255806250
