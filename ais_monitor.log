@@ -314712,3 +314712,14 @@
 2026-12-28 04:52:04,477 - INFO - Saved positions, cleaned 183 old records
 2026-12-28 04:52:04,493 - INFO - Exported GeoJSON to out (trails: 191)
 2026-12-28 04:52:04,493 - INFO - No breaches detected
+2026-12-28 04:58:19,272 - INFO - Loaded geofence: piiratud
+2026-12-28 04:58:19,281 - INFO - Database ready: /home/runner/work/keri-ais-monitor/keri-ais-monitor/ais_trails.db
+2026-12-28 04:58:19,281 - INFO - --- Starting check ---
+2026-12-28 04:58:19,281 - INFO - Fetching vessel metadata...
+2026-12-28 04:58:19,336 - INFO - Loaded metadata for 791 vessels
+2026-12-28 04:58:19,336 - INFO - Fetching AIS data...
+2026-12-28 04:58:19,391 - INFO - Found 182 vessels in Gulf of Finland
+2026-12-28 04:58:19,397 - INFO - Saved positions, cleaned 185 old records
+2026-12-28 04:58:19,397 - WARNING - BREACH: ECO KHAMSIN (MMSI 249537000) in restricted area (speed: 5.8 knots)
+2026-12-28 04:58:19,414 - INFO - Exported GeoJSON to out (trails: 192)
+2026-12-28 04:58:20,418 - INFO - Alert sent for MMSI 249537000
