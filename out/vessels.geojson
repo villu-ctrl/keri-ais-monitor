@@ -6,17 +6,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          25.854035,
-          59.839672
+          25.853618,
+          59.839742
         ]
       },
       "properties": {
         "mmsi": 477856900,
         "name": "AAI PRELUDE",
-        "sog": 0.0,
+        "sog": 0.1,
         "cog": 137.0,
-        "heading": 254,
-        "timestamp": "1798580398255"
+        "heading": 249,
+        "timestamp": "1798580752811"
       }
     },
     {
@@ -24,8 +24,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          25.00942,
-          60.16917
+          25.009402,
+          60.169177
         ]
       },
       "properties": {
@@ -34,7 +34,7 @@
         "sog": 0.0,
         "cog": 0.0,
         "heading": 511,
-        "timestamp": "1798580399420"
+        "timestamp": "1798580759427"
       }
     },
     {
@@ -42,17 +42,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          25.519788,
-          60.017207
+          25.519825,
+          60.017615
         ]
       },
       "properties": {
         "mmsi": 255915979,
         "name": "STEN BERGEN",
         "sog": 0.2,
-        "cog": 338.8,
-        "heading": 279,
-        "timestamp": "1798580270200"
+        "cog": 1.1,
+        "heading": 263,
+        "timestamp": "1798580803914"
       }
     },
     {
@@ -60,17 +60,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.762903,
-          59.445518
+          24.762908,
+          59.445515
         ]
       },
       "properties": {
         "mmsi": 230705000,
         "name": "VIKING XPRS",
         "sog": 0.0,
-        "cog": 269.3,
+        "cog": 200.7,
         "heading": 232,
-        "timestamp": "1798580229778"
+        "timestamp": "1798580770351"
       }
     },
     {
@@ -78,17 +78,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.953488,
-          60.167427
+          24.953483,
+          60.167425
         ]
       },
       "properties": {
         "mmsi": 230087600,
         "name": "HELSINKI",
         "sog": 0.0,
-        "cog": 4.2,
+        "cog": 323.9,
         "heading": 268,
-        "timestamp": "1798580278086"
+        "timestamp": "1798580637022"
       }
     },
     {
@@ -96,17 +96,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.004883,
-          59.831333
+          26.005033,
+          59.83105
         ]
       },
       "properties": {
         "mmsi": 249875000,
         "name": "FAIR LADY",
-        "sog": 0.1,
-        "cog": 347.0,
-        "heading": 234,
-        "timestamp": "1798580365285"
+        "sog": 0.3,
+        "cog": 154.0,
+        "heading": 228,
+        "timestamp": "1798580724293"
       }
     },
     {
@@ -114,8 +114,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          25.554323,
-          60.307767
+          25.554252,
+          60.307795
         ]
       },
       "properties": {
@@ -124,7 +124,7 @@
         "sog": 0.0,
         "cog": 322.3,
         "heading": 203,
-        "timestamp": "1798580277939"
+        "timestamp": "1798580637452"
       }
     },
     {
@@ -140,9 +140,9 @@
         "mmsi": 276008110,
         "name": "KRATT",
         "sog": 0.0,
-        "cog": 217.3,
+        "cog": 292.1,
         "heading": 214,
-        "timestamp": "1798580275541"
+        "timestamp": "1798580636020"
       }
     },
     {
@@ -150,35 +150,161 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          25.831587,
-          59.828655
-        ]
-      },
-      "properties": {
-        "mmsi": 305762000,
-        "name": "OLYMP TRADER",
-        "sog": 0.3,
-        "cog": 130.4,
-        "heading": 208,
-        "timestamp": "1798580268382"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          24.793925,
-          59.55859
+          24.793975,
+          59.558572
         ]
       },
       "properties": {
         "mmsi": 276582000,
         "name": "AHTO 23",
+        "sog": 0.1,
+        "cog": 360.0,
+        "heading": 511,
+        "timestamp": "1798580630784"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.832232,
+          59.828162
+        ]
+      },
+      "properties": {
+        "mmsi": 305762000,
+        "name": "OLYMP TRADER",
+        "sog": 0.8,
+        "cog": 339.8,
+        "heading": 276,
+        "timestamp": "1798580808216"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.704248,
+          59.458632
+        ]
+      },
+      "properties": {
+        "mmsi": 210100000,
+        "name": "RIX FJORD",
+        "sog": 0.0,
+        "cog": 309.9,
+        "heading": 301,
+        "timestamp": "1798580501104"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.719557,
+          59.457605
+        ]
+      },
+      "properties": {
+        "mmsi": 276756000,
+        "name": "AHTO 28",
+        "sog": 0.0,
+        "cog": 60.8,
+        "heading": 36,
+        "timestamp": "1798580554335"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.71001,
+          59.460407
+        ]
+      },
+      "properties": {
+        "mmsi": 259859000,
+        "name": "HALTBAKK COMABAR",
+        "sog": 0.0,
+        "cog": 334.6,
+        "heading": 511,
+        "timestamp": "1798580653108"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.939307,
+          59.498477
+        ]
+      },
+      "properties": {
+        "mmsi": 276702000,
+        "name": "AHTO 26",
+        "sog": 0.0,
+        "cog": 279.7,
+        "heading": 222,
+        "timestamp": "1798580650020"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.7075,
+          59.458833
+        ]
+      },
+      "properties": {
+        "mmsi": 230352000,
+        "name": "MARJATTA",
+        "sog": 0.0,
+        "cog": 183.0,
+        "heading": 43,
+        "timestamp": "1798580642619"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.547118,
+          60.298052
+        ]
+      },
+      "properties": {
+        "mmsi": 636026037,
+        "name": "LUMI AURORA",
+        "sog": 0.0,
+        "cog": 241.2,
+        "heading": 185,
+        "timestamp": "1798580642305"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.337978,
+          60.186053
+        ]
+      },
+      "properties": {
+        "mmsi": 255806247,
+        "name": "SILVA",
         "sog": 0.2,
-        "cog": 360.0,
-        "heading": 511,
-        "timestamp": "1798580272608"
+        "cog": 347.0,
+        "heading": 267,
+        "timestamp": "1798580645683"
       }
     },
     {
@@ -186,17 +312,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.082332,
-          59.33294
+          24.739528,
+          59.454397
         ]
       },
       "properties": {
-        "mmsi": 210387000,
-        "name": "RIX MELODY",
+        "mmsi": 276329000,
+        "name": "SALME",
         "sog": 0.0,
-        "cog": 144.0,
-        "heading": 330,
-        "timestamp": "1798580129695"
+        "cog": 93.1,
+        "heading": 2,
+        "timestamp": "1798580645599"
       }
     },
     {
@@ -204,17 +330,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          25.035775,
-          60.148955
+          24.655712,
+          59.457132
         ]
       },
       "properties": {
-        "mmsi": 230055040,
-        "name": "MIINA",
+        "mmsi": 276837000,
+        "name": "AGAR",
         "sog": 0.0,
-        "cog": 360.0,
-        "heading": 511,
-        "timestamp": "1798580227764"
+        "cog": 359.8,
+        "heading": 137,
+        "timestamp": "1798580653896"
       }
     },
     {
@@ -222,17 +348,1223 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.945303,
-          60.477668
+          26.911728,
+          60.420165
+        ]
+      },
+      "properties": {
+        "mmsi": 255806086,
+        "name": "SONDERBORG",
+        "sog": 0.0,
+        "cog": 217.6,
+        "heading": 319,
+        "timestamp": "1798580654642"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.91785,
+          59.840007
+        ]
+      },
+      "properties": {
+        "mmsi": 314001142,
+        "name": "BC INTEGRITY",
+        "sog": 0.0,
+        "cog": 318.5,
+        "heading": 236,
+        "timestamp": "1798580635556"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.962412,
+          60.171798
+        ]
+      },
+      "properties": {
+        "mmsi": 230941940,
+        "name": "VARTIOLAIVA 55",
+        "sog": 0.0,
+        "cog": 111.9,
+        "heading": 193,
+        "timestamp": "1798580651096"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.529077,
+          60.026997
+        ]
+      },
+      "properties": {
+        "mmsi": 259936000,
+        "name": "STAV VIKING",
+        "sog": 0.1,
+        "cog": 359.0,
+        "heading": 269,
+        "timestamp": "1798580651054"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.941545,
+          59.499032
+        ]
+      },
+      "properties": {
+        "mmsi": 266454000,
+        "name": "DONIA",
+        "sog": 0.0,
+        "cog": 31.5,
+        "heading": 132,
+        "timestamp": "1798580637676"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.717873,
+          59.457875
+        ]
+      },
+      "properties": {
+        "mmsi": 276798000,
+        "name": "JAKOB PREI",
+        "sog": 0.0,
+        "cog": 317.9,
+        "heading": 122,
+        "timestamp": "1798580657859"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.961137,
+          60.160007
+        ]
+      },
+      "properties": {
+        "mmsi": 230985490,
+        "name": "SUOMENLINNA II",
+        "sog": 0.0,
+        "cog": 231.0,
+        "heading": 142,
+        "timestamp": "1798580657748"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.649567,
+          59.465317
+        ]
+      },
+      "properties": {
+        "mmsi": 219222000,
+        "name": "KATTEGAT",
+        "sog": 0.0,
+        "cog": 354.0,
+        "heading": 122,
+        "timestamp": "1798580662443"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.549555,
+          60.269085
+        ]
+      },
+      "properties": {
+        "mmsi": 259888000,
+        "name": "STAVFJORD",
+        "sog": 0.0,
+        "cog": 160.3,
+        "heading": 276,
+        "timestamp": "1798580666134"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.919498,
+          60.151695
+        ]
+      },
+      "properties": {
+        "mmsi": 230938490,
+        "name": "KUOKKA PEKKA 2",
+        "sog": 0.1,
+        "cog": 352.3,
+        "heading": 511,
+        "timestamp": "1798580678389"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.923678,
+          60.428228
+        ]
+      },
+      "properties": {
+        "mmsi": 210340000,
+        "name": "ARABELLA",
+        "sog": 0.1,
+        "cog": 5.5,
+        "heading": 137,
+        "timestamp": "1798580659225"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.768527,
+          59.444772
+        ]
+      },
+      "properties": {
+        "mmsi": 276519000,
+        "name": "VICTORIA 1",
+        "sog": 0.0,
+        "cog": 31.8,
+        "heading": 223,
+        "timestamp": "1798580663348"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.888588,
+          60.15575
+        ]
+      },
+      "properties": {
+        "mmsi": 230987940,
+        "name": "JOANNA SATURNA",
+        "sog": 0.0,
+        "cog": 183.2,
+        "heading": 102,
+        "timestamp": "1798580672147"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.951492,
+          60.473537
+        ]
+      },
+      "properties": {
+        "mmsi": 230302000,
+        "name": "MERIKARHU",
+        "sog": 0.0,
+        "cog": 213.8,
+        "heading": 43,
+        "timestamp": "1798580675648"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.089892,
+          59.867507
+        ]
+      },
+      "properties": {
+        "mmsi": 341593000,
+        "name": "AZOV FUTURE",
+        "sog": 0.0,
+        "cog": 108.1,
+        "heading": 239,
+        "timestamp": "1798580676476"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.016595,
+          59.871388
+        ]
+      },
+      "properties": {
+        "mmsi": 268250004,
+        "name": "DENEB",
+        "sog": 0.7,
+        "cog": 150.3,
+        "heading": 209,
+        "timestamp": "1798580679142"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.800945,
+          59.832612
+        ]
+      },
+      "properties": {
+        "mmsi": 636024380,
+        "name": "STAR MYSTIC",
+        "sog": 0.2,
+        "cog": 144.2,
+        "heading": 258,
+        "timestamp": "1798580684144"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.19739,
+          60.2184
+        ]
+      },
+      "properties": {
+        "mmsi": 230642000,
+        "name": "FINNMILL",
+        "sog": 0.0,
+        "cog": 307.6,
+        "heading": 139,
+        "timestamp": "1798580689947"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.921537,
+          60.426228
+        ]
+      },
+      "properties": {
+        "mmsi": 244130641,
+        "name": "RUYTER",
+        "sog": 0.0,
+        "cog": 183.7,
+        "heading": 131,
+        "timestamp": "1798580702318"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.980422,
+          60.16741
+        ]
+      },
+      "properties": {
+        "mmsi": 230108590,
+        "name": "EHRENSVAERD",
+        "sog": 0.0,
+        "cog": 0.1,
+        "heading": 56,
+        "timestamp": "1798580710424"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.944483,
+          59.846427
+        ]
+      },
+      "properties": {
+        "mmsi": 538009365,
+        "name": "YANGTZE QUANTUM",
+        "sog": 0.2,
+        "cog": 350.0,
+        "heading": 232,
+        "timestamp": "1798580678297"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.72085,
+          59.45861
+        ]
+      },
+      "properties": {
+        "mmsi": 276784000,
+        "name": "AHTO-01",
+        "sog": 0.0,
+        "cog": 198.3,
+        "heading": 210,
+        "timestamp": "1798580678517"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.94042,
+          59.497253
+        ]
+      },
+      "properties": {
+        "mmsi": 230989380,
+        "name": "TRITON",
+        "sog": 0.0,
+        "cog": 297.2,
+        "heading": 194,
+        "timestamp": "1798580683664"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.551382,
+          60.304607
+        ]
+      },
+      "properties": {
+        "mmsi": 230689000,
+        "name": "UIKKU",
+        "sog": 0.0,
+        "cog": 276.3,
+        "heading": 18,
+        "timestamp": "1798580688662"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.927792,
+          60.160333
+        ]
+      },
+      "properties": {
+        "mmsi": 276504000,
+        "name": "H.KANTER",
+        "sog": 0.0,
+        "cog": 277.7,
+        "heading": 103,
+        "timestamp": "1798580687822"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.97411,
+          60.160467
+        ]
+      },
+      "properties": {
+        "mmsi": 230108610,
+        "name": "SUOKKI",
+        "sog": 8.5,
+        "cog": 309.2,
+        "heading": 307,
+        "timestamp": "1798580800776"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.703147,
+          59.457555
+        ]
+      },
+      "properties": {
+        "mmsi": 276835000,
+        "name": "TORVIK",
+        "sog": 0.0,
+        "cog": 145.3,
+        "heading": 511,
+        "timestamp": "1798580802354"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.298938,
+          59.705588
+        ]
+      },
+      "properties": {
+        "mmsi": 248387000,
+        "name": "PRINCESS NATALI",
+        "sog": 11.9,
+        "cog": 75.6,
+        "heading": 74,
+        "timestamp": "1798580802869"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.624023,
+          60.205715
+        ]
+      },
+      "properties": {
+        "mmsi": 230022010,
+        "name": "PILOT L147",
+        "sog": 0.1,
+        "cog": 260.5,
+        "heading": 155,
+        "timestamp": "1798580802827"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.552143,
+          60.31096
+        ]
+      },
+      "properties": {
+        "mmsi": 230286000,
+        "name": "ESKO",
+        "sog": 0.0,
+        "cog": 312.8,
+        "heading": 183,
+        "timestamp": "1798580803914"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.753225,
+          59.48755
+        ]
+      },
+      "properties": {
+        "mmsi": 230628000,
+        "name": "FINLANDIA",
+        "sog": 20.8,
+        "cog": 155.1,
+        "heading": 155,
+        "timestamp": "1798580807218"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.87678,
+          59.943262
+        ]
+      },
+      "properties": {
+        "mmsi": 276859000,
+        "name": "MYSTAR",
+        "sog": 22.0,
+        "cog": 11.3,
+        "heading": 9,
+        "timestamp": "1798580807941"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.999808,
+          59.50269
+        ]
+      },
+      "properties": {
+        "mmsi": 311001791,
+        "name": "MISJE KANDY",
+        "sog": 0.0,
+        "cog": 292.7,
+        "heading": 319,
+        "timestamp": "1798580714010"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.940128,
+          59.497648
+        ]
+      },
+      "properties": {
+        "mmsi": 276832000,
+        "name": "VEGA",
+        "sog": 0.0,
+        "cog": 190.3,
+        "heading": 298,
+        "timestamp": "1798580801951"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.2544,
+          60.129382
+        ]
+      },
+      "properties": {
+        "mmsi": 230663000,
+        "name": "EEVA VG",
+        "sog": 11.3,
+        "cog": 227.0,
+        "heading": 227,
+        "timestamp": "1798580802742"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.267085,
+          60.08125
+        ]
+      },
+      "properties": {
+        "mmsi": 247489200,
+        "name": "SOUTH ENABLER",
+        "sog": 12.4,
+        "cog": 207.7,
+        "heading": 207,
+        "timestamp": "1798580804099"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.915838,
+          60.437212
+        ]
+      },
+      "properties": {
+        "mmsi": 230992970,
+        "name": "VIIKARI",
+        "sog": 0.0,
+        "cog": 200.6,
+        "heading": 252,
+        "timestamp": "1798580804141"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.280618,
+          59.86828
+        ]
+      },
+      "properties": {
+        "mmsi": 273611350,
+        "name": "NOVIK ANNA",
+        "sog": 12.7,
+        "cog": 260.7,
+        "heading": 263,
+        "timestamp": "1798580804712"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.701173,
+          59.455768
+        ]
+      },
+      "properties": {
+        "mmsi": 276342000,
+        "name": "VIIKING",
+        "sog": 0.0,
+        "cog": 340.7,
+        "heading": 511,
+        "timestamp": "1798580804755"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.1507,
+          60.258433
+        ]
+      },
+      "properties": {
+        "mmsi": 230025450,
+        "name": "JACOB",
+        "sog": 5.2,
+        "cog": 251.1,
+        "heading": 255,
+        "timestamp": "1798580806629"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.972728,
+          60.169457
+        ]
+      },
+      "properties": {
+        "mmsi": 230290000,
+        "name": "URHO",
+        "sog": 0.0,
+        "cog": 6.6,
+        "heading": 243,
+        "timestamp": "1798580718813"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.980062,
+          60.16742
+        ]
+      },
+      "properties": {
+        "mmsi": 230112370,
+        "name": "HESSU",
+        "sog": 0.0,
+        "cog": 131.5,
+        "heading": 225,
+        "timestamp": "1798580726279"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.921275,
+          60.428072
+        ]
+      },
+      "properties": {
+        "mmsi": 259272000,
+        "name": "HAVSTRAUM",
+        "sog": 0.0,
+        "cog": 124.3,
+        "heading": 124,
+        "timestamp": "1798580727121"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.79172,
+          59.844753
+        ]
+      },
+      "properties": {
+        "mmsi": 538012490,
+        "name": "XIN HAI TONG 62",
+        "sog": 0.4,
+        "cog": 326.2,
+        "heading": 267,
+        "timestamp": "1798580729642"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.012322,
+          59.637238
+        ]
+      },
+      "properties": {
+        "mmsi": 276810000,
+        "name": "WRANGO",
+        "sog": 0.0,
+        "cog": 347.1,
+        "heading": 290,
+        "timestamp": "1798580731891"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.703033,
+          59.748783
+        ]
+      },
+      "properties": {
+        "mmsi": 538011977,
+        "name": "AGIA IRINI",
+        "sog": 13.7,
+        "cog": 77.0,
+        "heading": 79,
+        "timestamp": "1798580800734"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.578147,
+          60.337463
+        ]
+      },
+      "properties": {
+        "mmsi": 230046990,
+        "name": "MT5300",
+        "sog": 0.0,
+        "cog": 308.5,
+        "heading": 511,
+        "timestamp": "1798580801015"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.917737,
+          60.437522
+        ]
+      },
+      "properties": {
+        "mmsi": 276858000,
+        "name": "SELENE",
+        "sog": 0.0,
+        "cog": 327.2,
+        "heading": 75,
+        "timestamp": "1798580802396"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.435433,
+          60.08769
+        ]
+      },
+      "properties": {
+        "mmsi": 305014400,
+        "name": "AURUM",
+        "sog": 12.8,
+        "cog": 209.8,
+        "heading": 210,
+        "timestamp": "1798580806025"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.718213,
+          59.45765
+        ]
+      },
+      "properties": {
+        "mmsi": 276797000,
+        "name": "AHTO-29",
+        "sog": 0.0,
+        "cog": 200.7,
+        "heading": 302,
+        "timestamp": "1798580807065"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.203005,
+          60.209475
+        ]
+      },
+      "properties": {
+        "mmsi": 305654000,
+        "name": "ALEXANDER B",
+        "sog": 2.3,
+        "cog": 260.7,
+        "heading": 338,
+        "timestamp": "1798580806937"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.945947,
+          60.48683
+        ]
+      },
+      "properties": {
+        "mmsi": 230697000,
+        "name": "FINNECO II",
+        "sog": 0.0,
+        "cog": 98.3,
+        "heading": 156,
+        "timestamp": "1798580744649"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.949118,
+          60.482762
+        ]
+      },
+      "properties": {
+        "mmsi": 246456000,
+        "name": "SLOTERGRACHT",
+        "sog": 0.0,
+        "cog": 276.4,
+        "heading": 154,
+        "timestamp": "1798580748847"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.42754,
+          60.242442
+        ]
+      },
+      "properties": {
+        "mmsi": 256882000,
+        "name": "CMA CGM RUNDALE",
+        "sog": 11.9,
+        "cog": 207.5,
+        "heading": 208,
+        "timestamp": "1798580799172"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.011852,
+          59.899723
+        ]
+      },
+      "properties": {
+        "mmsi": 636022330,
+        "name": "LODESTAR CAPELLA",
+        "sog": 13.8,
+        "cog": 71.8,
+        "heading": 73,
+        "timestamp": "1798580799076"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.552242,
+          60.311327
+        ]
+      },
+      "properties": {
+        "mmsi": 230946000,
+        "name": "UKKO",
+        "sog": 0.0,
+        "cog": 249.7,
+        "heading": 179,
+        "timestamp": "1798580803656"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.445703,
+          60.27536
+        ]
+      },
+      "properties": {
+        "mmsi": 230045240,
+        "name": "PILOT L149",
+        "sog": 0.0,
+        "cog": 358.6,
+        "heading": 218,
+        "timestamp": "1798580804494"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.983438,
+          60.146007
+        ]
+      },
+      "properties": {
+        "mmsi": 230169030,
+        "name": "RODNY",
+        "sog": 0.0,
+        "cog": 360.0,
+        "heading": 141,
+        "timestamp": "1798580754004"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.652908,
+          59.461417
+        ]
+      },
+      "properties": {
+        "mmsi": 246598000,
+        "name": "BEATRIX",
+        "sog": 0.0,
+        "cog": 37.7,
+        "heading": 120,
+        "timestamp": "1798580754735"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.261107,
+          60.402883
+        ]
+      },
+      "properties": {
+        "mmsi": 230992690,
+        "name": "GRISSLAN",
+        "sog": 0.0,
+        "cog": 246.4,
+        "heading": 30,
+        "timestamp": "1798580755205"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.990592,
+          59.844243
+        ]
+      },
+      "properties": {
+        "mmsi": 314001015,
+        "name": "DERIN",
+        "sog": 0.1,
+        "cog": 290.6,
+        "heading": 243,
+        "timestamp": "1798580762038"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.192655,
+          60.209795
+        ]
+      },
+      "properties": {
+        "mmsi": 230685000,
+        "name": "FINBO CARGO",
+        "sog": 0.0,
+        "cog": 325.7,
+        "heading": 230,
+        "timestamp": "1798580766778"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.211248,
+          59.760258
+        ]
+      },
+      "properties": {
+        "mmsi": 538004371,
+        "name": "VELOS POLARIS",
+        "sog": 11.3,
+        "cog": 254.9,
+        "heading": 257,
+        "timestamp": "1798580799914"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.502885,
+          59.897705
+        ]
+      },
+      "properties": {
+        "mmsi": 273217520,
+        "name": "G ROSSINI",
+        "sog": 10.7,
+        "cog": 258.6,
+        "heading": 257,
+        "timestamp": "1798580805227"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.969803,
+          60.168758
+        ]
+      },
+      "properties": {
+        "mmsi": 230014910,
+        "name": "MT1310",
+        "sog": 0.0,
+        "cog": 90.1,
+        "heading": 511,
+        "timestamp": "1798580806204"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.20241,
+          60.208995
+        ]
+      },
+      "properties": {
+        "mmsi": 276718000,
+        "name": "CASTOR",
+        "sog": 5.0,
+        "cog": 284.1,
+        "heading": 60,
+        "timestamp": "1798580805983"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.607693,
+          59.83515
+        ]
+      },
+      "properties": {
+        "mmsi": 246133000,
+        "name": "CORAL NORDIC",
+        "sog": 0.3,
+        "cog": 360.0,
+        "heading": 262,
+        "timestamp": "1798580753591"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.9453,
+          60.477672
         ]
       },
       "properties": {
         "mmsi": 230275000,
         "name": "NORDICA",
         "sog": 0.0,
-        "cog": 104.2,
+        "cog": 132.5,
         "heading": 296,
-        "timestamp": "1798580243889"
+        "timestamp": "1798580783978"
       }
     },
     {
@@ -240,8 +1572,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.961912,
-          60.170497
+          24.96191,
+          60.170495
         ]
       },
       "properties": {
@@ -250,7 +1582,7 @@
         "sog": 0.0,
         "cog": 239.0,
         "heading": 195,
-        "timestamp": "1798580244101"
+        "timestamp": "1798580785646"
       }
     },
     {
@@ -258,35 +1590,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          25.704767,
-          59.834123
+          24.973972,
+          60.105018
         ]
       },
       "properties": {
-        "mmsi": 636022440,
-        "name": "MEGEVE",
-        "sog": 0.1,
-        "cog": 354.7,
-        "heading": 225,
-        "timestamp": "1798580245023"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          25.20047,
-          60.216443
-        ]
-      },
-      "properties": {
-        "mmsi": 230985150,
-        "name": "HECTOR",
+        "mmsi": 230091080,
+        "name": "PILOT L153",
         "sog": 0.0,
-        "cog": 177.7,
-        "heading": 139,
-        "timestamp": "1798580247368"
+        "cog": 166.0,
+        "heading": 165,
+        "timestamp": "1798580802036"
       }
     },
     {
@@ -294,17 +1608,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.941712,
-          59.499523
+          24.357288,
+          59.717327
         ]
       },
       "properties": {
-        "mmsi": 563330900,
-        "name": "CLYNELISH",
-        "sog": 0.0,
-        "cog": 248.9,
-        "heading": 132,
-        "timestamp": "1798580251649"
+        "mmsi": 304444000,
+        "name": "CLARA",
+        "sog": 11.9,
+        "cog": 76.0,
+        "heading": 77,
+        "timestamp": "1798580803605"
       }
     },
     {
@@ -312,17 +1626,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          25.540167,
-          60.265038
+          26.963792,
+          60.460313
         ]
       },
       "properties": {
-        "mmsi": 230707000,
-        "name": "HALTI",
+        "mmsi": 230942840,
+        "name": "OTAVA",
         "sog": 0.0,
-        "cog": 130.9,
-        "heading": 280,
-        "timestamp": "1798580250733"
+        "cog": 92.0,
+        "heading": 186,
+        "timestamp": "1798580802827"
       }
     },
     {
@@ -330,8 +1644,134 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          25.555338,
-          60.3126
+          26.963903,
+          60.460733
+        ]
+      },
+      "properties": {
+        "mmsi": 230991258,
+        "name": "TEKLA I",
+        "sog": 0.0,
+        "cog": 360.0,
+        "heading": 511,
+        "timestamp": "1798580804057"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.552233,
+          60.310505
+        ]
+      },
+      "properties": {
+        "mmsi": 230947000,
+        "name": "AHTI",
+        "sog": 0.0,
+        "cog": 149.0,
+        "heading": 180,
+        "timestamp": "1798580806204"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.980907,
+          60.107077
+        ]
+      },
+      "properties": {
+        "mmsi": 230125910,
+        "name": "PILOT L-139",
+        "sog": 8.6,
+        "cog": 255.7,
+        "heading": 252,
+        "timestamp": "1798580806587"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.176093,
+          59.680575
+        ]
+      },
+      "properties": {
+        "mmsi": 636025693,
+        "name": "XINGHAI",
+        "sog": 12.4,
+        "cog": 71.3,
+        "heading": 72,
+        "timestamp": "1798580808520"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.258828,
+          59.717258
+        ]
+      },
+      "properties": {
+        "mmsi": 209624000,
+        "name": "AQUAMAR",
+        "sog": 9.7,
+        "cog": 149.5,
+        "heading": 151,
+        "timestamp": "1798580808367"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.035765,
+          60.148958
+        ]
+      },
+      "properties": {
+        "mmsi": 230055040,
+        "name": "MIINA",
+        "sog": 0.0,
+        "cog": 360.0,
+        "heading": 511,
+        "timestamp": "1798580769138"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.238428,
+          59.96286
+        ]
+      },
+      "properties": {
+        "mmsi": 341432002,
+        "name": "MULTIMARE",
+        "sog": 8.7,
+        "cog": 76.7,
+        "heading": 75,
+        "timestamp": "1798580771416"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.555357,
+          60.312612
         ]
       },
       "properties": {
@@ -340,7 +1780,7 @@
         "sog": 0.0,
         "cog": 231.5,
         "heading": 128,
-        "timestamp": "1798580232418"
+        "timestamp": "1798580771930"
       }
     },
     {
@@ -348,26 +1788,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.928442,
-          60.160282
-        ]
-      },
-      "properties": {
-        "mmsi": 230047000,
-        "name": "AJAX",
-        "sog": 0.0,
-        "cog": 0.0,
-        "heading": 102,
-        "timestamp": "1798580255518"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          26.257857,
-          60.410418
+          26.25793,
+          60.410462
         ]
       },
       "properties": {
@@ -376,7 +1798,7 @@
         "sog": 0.0,
         "cog": 341.3,
         "heading": 132,
-        "timestamp": "1798580237119"
+        "timestamp": "1798580776624"
       }
     },
     {
@@ -384,17 +1806,125 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.33824,
-          60.185762
+          26.442127,
+          59.964495
         ]
       },
       "properties": {
-        "mmsi": 255806247,
-        "name": "SILVA",
-        "sog": 0.8,
-        "cog": 64.5,
-        "heading": 261,
-        "timestamp": "1798580285185"
+        "mmsi": 273354680,
+        "name": "SOFIA",
+        "sog": 8.3,
+        "cog": 74.0,
+        "heading": 73,
+        "timestamp": "1798580801515"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.70783,
+          60.011747
+        ]
+      },
+      "properties": {
+        "mmsi": 613471021,
+        "name": "ROYAL ICE",
+        "sog": 12.9,
+        "cog": 278.6,
+        "heading": 279,
+        "timestamp": "1798580802700"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.708168,
+          59.457903
+        ]
+      },
+      "properties": {
+        "mmsi": 276260000,
+        "name": "NAFTA",
+        "sog": 0.0,
+        "cog": 134.7,
+        "heading": 252,
+        "timestamp": "1798580805551"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.672483,
+          59.450667
+        ]
+      },
+      "properties": {
+        "mmsi": 276636000,
+        "name": "ARKTURUS",
+        "sog": 0.0,
+        "cog": 56.4,
+        "heading": 132,
+        "timestamp": "1798580806342"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.623713,
+          60.205843
+        ]
+      },
+      "properties": {
+        "mmsi": 230180500,
+        "name": "PILOT L250",
+        "sog": 0.0,
+        "cog": 78.6,
+        "heading": 158,
+        "timestamp": "1798580807856"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.259357,
+          60.408872
+        ]
+      },
+      "properties": {
+        "mmsi": 230091450,
+        "name": "KALKKE",
+        "sog": 0.0,
+        "cog": 151.7,
+        "heading": 144,
+        "timestamp": "1798580780020"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.70546,
+          59.833367
+        ]
+      },
+      "properties": {
+        "mmsi": 636022440,
+        "name": "MEGEVE",
+        "sog": 0.4,
+        "cog": 125.3,
+        "heading": 241,
+        "timestamp": "1798580780020"
       }
     },
     {
@@ -410,9 +1940,9 @@
         "mmsi": 219115000,
         "name": "VENTA MAERSK",
         "sog": 0.0,
-        "cog": 50.4,
+        "cog": 230.4,
         "heading": 320,
-        "timestamp": "1798580243375"
+        "timestamp": "1798580782911"
       }
     },
     {
@@ -420,395 +1950,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          25.000803,
-          59.502152
+          25.200463,
+          60.21644
         ]
       },
       "properties": {
-        "mmsi": 304717000,
-        "name": "HAV TUNA",
+        "mmsi": 230985150,
+        "name": "HECTOR",
         "sog": 0.0,
-        "cog": 162.2,
-        "heading": 138,
-        "timestamp": "1798580265255"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          26.974362,
-          60.482802
-        ]
-      },
-      "properties": {
-        "mmsi": 245266000,
-        "name": "LADY MENNA",
-        "sog": 0.0,
-        "cog": 325.7,
-        "heading": 161,
-        "timestamp": "1798580267860"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          24.709993,
-          59.460367
-        ]
-      },
-      "properties": {
-        "mmsi": 259859000,
-        "name": "HALTBAKK COMABAR",
-        "sog": 0.0,
-        "cog": 338.3,
-        "heading": 511,
-        "timestamp": "1798580295745"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          25.91771,
-          59.839913
-        ]
-      },
-      "properties": {
-        "mmsi": 314001142,
-        "name": "BC INTEGRITY",
-        "sog": 0.0,
-        "cog": 318.5,
-        "heading": 242,
-        "timestamp": "1798580276252"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          24.941578,
-          59.499052
-        ]
-      },
-      "properties": {
-        "mmsi": 266454000,
-        "name": "DONIA",
-        "sog": 0.0,
-        "cog": 31.5,
-        "heading": 132,
-        "timestamp": "1798580279359"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          24.962415,
-          60.171798
-        ]
-      },
-      "properties": {
-        "mmsi": 230941940,
-        "name": "VARTIOLAIVA 55",
-        "sog": 0.1,
-        "cog": 294.1,
-        "heading": 194,
-        "timestamp": "1798580286756"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          24.739507,
-          59.454397
-        ]
-      },
-      "properties": {
-        "mmsi": 276329000,
-        "name": "SALME",
-        "sog": 0.0,
-        "cog": 147.9,
-        "heading": 1,
-        "timestamp": "1798580287229"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          24.939303,
-          59.498465
-        ]
-      },
-      "properties": {
-        "mmsi": 276702000,
-        "name": "AHTO 26",
-        "sog": 0.0,
-        "cog": 172.8,
-        "heading": 221,
-        "timestamp": "1798580291509"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          25.529237,
-          60.026878
-        ]
-      },
-      "properties": {
-        "mmsi": 259936000,
-        "name": "STAV VIKING",
-        "sog": 0.1,
-        "cog": 309.3,
-        "heading": 276,
-        "timestamp": "1798580291466"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          24.961148,
-          60.16
-        ]
-      },
-      "properties": {
-        "mmsi": 230985490,
-        "name": "SUOMENLINNA II",
-        "sog": 0.0,
-        "cog": 231.0,
-        "heading": 142,
-        "timestamp": "1798580292761"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          24.65573,
-          59.457167
-        ]
-      },
-      "properties": {
-        "mmsi": 276837000,
-        "name": "AGAR",
-        "sog": 0.0,
-        "cog": 221.1,
-        "heading": 138,
-        "timestamp": "1798580293849"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          26.911702,
-          60.420157
-        ]
-      },
-      "properties": {
-        "mmsi": 255806086,
-        "name": "SONDERBORG",
-        "sog": 0.0,
-        "cog": 217.6,
-        "heading": 318,
-        "timestamp": "1798580294711"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          26.923665,
-          60.428223
-        ]
-      },
-      "properties": {
-        "mmsi": 210340000,
-        "name": "ARABELLA",
-        "sog": 0.0,
-        "cog": 352.3,
-        "heading": 137,
-        "timestamp": "1798580299217"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          24.71786,
-          59.457853
-        ]
-      },
-      "properties": {
-        "mmsi": 276798000,
-        "name": "JAKOB PREI",
-        "sog": 0.0,
-        "cog": 289.6,
-        "heading": 122,
-        "timestamp": "1798580298719"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          26.617672,
-          60.020532
-        ]
-      },
-      "properties": {
-        "mmsi": 375671000,
-        "name": "GOLDEN ARSENAL",
-        "sog": 11.5,
-        "cog": 277.9,
-        "heading": 279,
-        "timestamp": "1798580406013"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          24.672483,
-          59.4507
-        ]
-      },
-      "properties": {
-        "mmsi": 276636000,
-        "name": "ARKTURUS",
-        "sog": 0.0,
-        "cog": 129.1,
-        "heading": 132,
-        "timestamp": "1798580407571"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          24.133105,
-          59.67352
-        ]
-      },
-      "properties": {
-        "mmsi": 636025693,
-        "name": "XINGHAI",
-        "sog": 12.4,
-        "cog": 71.7,
-        "heading": 72,
-        "timestamp": "1798580408557"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          24.240717,
-          59.732655
-        ]
-      },
-      "properties": {
-        "mmsi": 209624000,
-        "name": "AQUAMAR",
-        "sog": 9.7,
-        "cog": 147.9,
-        "heading": 151,
-        "timestamp": "1798580408165"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          24.70742,
-          59.458762
-        ]
-      },
-      "properties": {
-        "mmsi": 230352000,
-        "name": "MARJATTA",
-        "sog": 0.0,
-        "cog": 223.0,
-        "heading": 43,
-        "timestamp": "1798580281689"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          25.547098,
-          60.29806
-        ]
-      },
-      "properties": {
-        "mmsi": 636026037,
-        "name": "LUMI AURORA",
-        "sog": 0.0,
-        "cog": 241.2,
-        "heading": 185,
-        "timestamp": "1798580283221"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          25.800173,
-          59.833017
-        ]
-      },
-      "properties": {
-        "mmsi": 636024380,
-        "name": "STAR MYSTIC",
-        "sog": 0.4,
-        "cog": 148.3,
-        "heading": 230,
-        "timestamp": "1798580324166"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          25.197393,
-          60.218402
-        ]
-      },
-      "properties": {
-        "mmsi": 230642000,
-        "name": "FINNMILL",
-        "sog": 0.0,
-        "cog": 48.3,
+        "cog": 177.7,
         "heading": 139,
-        "timestamp": "1798580329101"
+        "timestamp": "1798580787083"
       }
     },
     {
@@ -816,17 +1968,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.649533,
-          59.465233
+          26.257488,
+          60.41176
         ]
       },
       "properties": {
-        "mmsi": 219222000,
-        "name": "KATTEGAT",
+        "mmsi": 244780000,
+        "name": "LADY DIANA",
         "sog": 0.0,
-        "cog": 199.0,
-        "heading": 122,
-        "timestamp": "1798580302411"
+        "cog": 269.8,
+        "heading": 177,
+        "timestamp": "1798580797663"
       }
     },
     {
@@ -834,530 +1986,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.972257,
-          60.169887
-        ]
-      },
-      "properties": {
-        "mmsi": 230661000,
-        "name": "POLARIS",
-        "sog": 0.0,
-        "cog": 302.2,
-        "heading": 242,
-        "timestamp": "1798580303979"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          24.888563,
-          60.155747
-        ]
-      },
-      "properties": {
-        "mmsi": 230987940,
-        "name": "JOANNA SATURNA",
-        "sog": 0.0,
-        "cog": 165.7,
-        "heading": 99,
-        "timestamp": "1798580312106"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          24.768528,
-          59.444772
-        ]
-      },
-      "properties": {
-        "mmsi": 276519000,
-        "name": "VICTORIA 1",
-        "sog": 0.0,
-        "cog": 70.5,
-        "heading": 223,
-        "timestamp": "1798580303198"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          26.951483,
-          60.473517
-        ]
-      },
-      "properties": {
-        "mmsi": 230302000,
-        "name": "MERIKARHU",
-        "sog": 0.0,
-        "cog": 213.8,
-        "heading": 43,
-        "timestamp": "1798580316416"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          25.549503,
-          60.269105
-        ]
-      },
-      "properties": {
-        "mmsi": 259888000,
-        "name": "STAVFJORD",
-        "sog": 0.0,
-        "cog": 160.3,
-        "heading": 278,
-        "timestamp": "1798580315940"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          25.551362,
-          60.304597
-        ]
-      },
-      "properties": {
-        "mmsi": 230689000,
-        "name": "UIKKU",
-        "sog": 0.0,
-        "cog": 276.3,
-        "heading": 17,
-        "timestamp": "1798580327192"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          24.927765,
-          60.160347
-        ]
-      },
-      "properties": {
-        "mmsi": 276504000,
-        "name": "H.KANTER",
-        "sog": 0.0,
-        "cog": 277.7,
-        "heading": 103,
-        "timestamp": "1798580327663"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          24.919455,
-          60.151778
-        ]
-      },
-      "properties": {
-        "mmsi": 230938490,
-        "name": "KUOKKA PEKKA 2",
-        "sog": 0.0,
-        "cog": 337.5,
-        "heading": 511,
-        "timestamp": "1798580386955"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          24.9742,
-          60.105317
-        ]
-      },
-      "properties": {
-        "mmsi": 230125940,
-        "name": "PILOT L140",
-        "sog": 0.0,
-        "cog": 339.2,
-        "heading": 16,
-        "timestamp": "1798580395027"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          24.969568,
-          60.168827
-        ]
-      },
-      "properties": {
-        "mmsi": 230111080,
-        "name": "MT1304",
-        "sog": 0.0,
-        "cog": 87.1,
-        "heading": 113,
-        "timestamp": "1798580398031"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          26.25175,
-          60.40681
-        ]
-      },
-      "properties": {
-        "mmsi": 230185590,
-        "name": "NORDIC HERO",
-        "sog": 0.0,
-        "cog": 132.7,
-        "heading": 511,
-        "timestamp": "1798580401726"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          25.552252,
-          60.311348
-        ]
-      },
-      "properties": {
-        "mmsi": 230946000,
-        "name": "UKKO",
-        "sog": 0.0,
-        "cog": 249.7,
-        "heading": 180,
-        "timestamp": "1798580402792"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          26.089897,
-          59.867483
-        ]
-      },
-      "properties": {
-        "mmsi": 341593000,
-        "name": "AZOV FUTURE",
-        "sog": 0.0,
-        "cog": 71.2,
-        "heading": 239,
-        "timestamp": "1798580313204"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          26.016335,
-          59.871682
-        ]
-      },
-      "properties": {
-        "mmsi": 268250004,
-        "name": "DENEB",
-        "sog": 0.5,
-        "cog": 328.5,
-        "heading": 232,
-        "timestamp": "1798580318609"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          25.945045,
-          59.845963
-        ]
-      },
-      "properties": {
-        "mmsi": 538009365,
-        "name": "YANGTZE QUANTUM",
-        "sog": 0.4,
-        "cog": 306.1,
-        "heading": 258,
-        "timestamp": "1798580318867"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          24.720845,
-          59.45861
-        ]
-      },
-      "properties": {
-        "mmsi": 276784000,
-        "name": "AHTO-01",
-        "sog": 0.0,
-        "cog": 47.8,
-        "heading": 209,
-        "timestamp": "1798580319880"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          26.755042,
-          60.008182
-        ]
-      },
-      "properties": {
-        "mmsi": 613471021,
-        "name": "ROYAL ICE",
-        "sog": 12.8,
-        "cog": 278.7,
-        "heading": 280,
-        "timestamp": "1798580401777"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          24.31447,
-          59.712333
-        ]
-      },
-      "properties": {
-        "mmsi": 304444000,
-        "name": "CLARA",
-        "sog": 11.9,
-        "cog": 77.5,
-        "heading": 77,
-        "timestamp": "1798580402877"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          26.288523,
-          60.101615
-        ]
-      },
-      "properties": {
-        "mmsi": 247489200,
-        "name": "SOUTH ENABLER",
-        "sog": 12.4,
-        "cog": 207.4,
-        "heading": 207,
-        "timestamp": "1798580403156"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          24.940152,
-          59.497658
-        ]
-      },
-      "properties": {
-        "mmsi": 276832000,
-        "name": "VEGA",
-        "sog": 0.0,
-        "cog": 190.3,
-        "heading": 298,
-        "timestamp": "1798580403345"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          26.445713,
-          60.275355
-        ]
-      },
-      "properties": {
-        "mmsi": 230045240,
-        "name": "PILOT L149",
-        "sog": 0.0,
-        "cog": 25.8,
-        "heading": 219,
-        "timestamp": "1798580402877"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          24.341947,
-          59.701365
-        ]
-      },
-      "properties": {
-        "mmsi": 210533000,
-        "name": "LARISSA B",
-        "sog": 11.5,
-        "cog": 76.8,
-        "heading": 77,
-        "timestamp": "1798580407665"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          24.940395,
-          59.497228
-        ]
-      },
-      "properties": {
-        "mmsi": 230989380,
-        "name": "TRITON",
-        "sog": 0.0,
-        "cog": 4.2,
-        "heading": 193,
-        "timestamp": "1798580322639"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          24.70434,
-          59.458588
-        ]
-      },
-      "properties": {
-        "mmsi": 210100000,
-        "name": "RIX FJORD",
-        "sog": 0.0,
-        "cog": 309.9,
-        "heading": 301,
-        "timestamp": "1798580322274"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          26.921492,
-          60.426307
-        ]
-      },
-      "properties": {
-        "mmsi": 244130641,
-        "name": "RUYTER",
-        "sog": 0.0,
-        "cog": 216.8,
-        "heading": 131,
-        "timestamp": "1798580341570"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          24.980427,
-          60.167428
-        ]
-      },
-      "properties": {
-        "mmsi": 230108590,
-        "name": "EHRENSVAERD",
-        "sog": 0.0,
-        "cog": 0.1,
-        "heading": 56,
-        "timestamp": "1798580351630"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          25.623708,
-          60.205842
-        ]
-      },
-      "properties": {
-        "mmsi": 230180500,
-        "name": "PILOT L250",
-        "sog": 0.0,
-        "cog": 78.6,
-        "heading": 159,
-        "timestamp": "1798580398073"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          24.251327,
-          59.765813
-        ]
-      },
-      "properties": {
-        "mmsi": 538004371,
-        "name": "VELOS POLARIS",
-        "sog": 11.3,
-        "cog": 254.9,
-        "heading": 257,
-        "timestamp": "1798580399623"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          24.969785,
-          60.168755
-        ]
-      },
-      "properties": {
-        "mmsi": 230014910,
-        "name": "MT1310",
-        "sog": 0.0,
-        "cog": 204.4,
-        "heading": 511,
-        "timestamp": "1798580404773"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          24.66964,
-          59.45174
+          24.669642,
+          59.451742
         ]
       },
       "properties": {
@@ -1366,7 +1996,7 @@
         "sog": 0.0,
         "cog": 290.0,
         "heading": 31,
-        "timestamp": "1798580407402"
+        "timestamp": "1798580797620"
       }
     },
     {
@@ -1374,17 +2004,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          25.578152,
-          60.337447
+          26.251693,
+          60.406863
         ]
       },
       "properties": {
-        "mmsi": 230046990,
-        "name": "MT5300",
+        "mmsi": 230185590,
+        "name": "NORDIC HERO",
         "sog": 0.0,
-        "cog": 309.1,
+        "cog": 132.7,
         "heading": 511,
-        "timestamp": "1798580399758"
+        "timestamp": "1798580801431"
       }
     },
     {
@@ -1392,17 +2022,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.649813,
-          59.81657
+          26.57633,
+          60.021082
         ]
       },
       "properties": {
-        "mmsi": 230687000,
-        "name": "JAARLI",
-        "sog": 14.6,
-        "cog": 256.7,
+        "mmsi": 375671000,
+        "name": "GOLDEN ARSENAL",
+        "sog": 11.2,
+        "cog": 256.0,
         "heading": 257,
-        "timestamp": "1798580401921"
+        "timestamp": "1798580805638"
       }
     },
     {
@@ -1410,17 +2040,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          25.624032,
-          60.205707
+          25.540095,
+          60.264925
         ]
       },
       "properties": {
-        "mmsi": 230022010,
-        "name": "PILOT L147",
+        "mmsi": 230707000,
+        "name": "HALTI",
         "sog": 0.0,
-        "cog": 260.5,
-        "heading": 156,
-        "timestamp": "1798580404185"
+        "cog": 130.9,
+        "heading": 285,
+        "timestamp": "1798580788467"
       }
     },
     {
@@ -1428,35 +2058,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          25.326085,
-          59.87202
+          24.97225,
+          60.169887
         ]
       },
       "properties": {
-        "mmsi": 273611350,
-        "name": "NOVIK ANNA",
-        "sog": 12.5,
-        "cog": 260.8,
-        "heading": 262,
-        "timestamp": "1798580405760"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          24.70811,
-          59.457887
-        ]
-      },
-      "properties": {
-        "mmsi": 276260000,
-        "name": "NAFTA",
+        "mmsi": 230661000,
+        "name": "POLARIS",
         "sog": 0.0,
-        "cog": 147.1,
-        "heading": 253,
-        "timestamp": "1798580406660"
+        "cog": 204.0,
+        "heading": 242,
+        "timestamp": "1798580789059"
       }
     },
     {
@@ -1464,17 +2076,107 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.999812,
-          59.502707
+          24.928427,
+          60.160278
         ]
       },
       "properties": {
-        "mmsi": 311001791,
-        "name": "MISJE KANDY",
+        "mmsi": 230047000,
+        "name": "AJAX",
+        "sog": 0.0,
+        "cog": 0.0,
+        "heading": 102,
+        "timestamp": "1798580791185"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.941772,
+          59.499527
+        ]
+      },
+      "properties": {
+        "mmsi": 563330900,
+        "name": "CLYNELISH",
+        "sog": 0.0,
+        "cog": 248.9,
+        "heading": 132,
+        "timestamp": "1798580791665"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.453737,
+          59.728242
+        ]
+      },
+      "properties": {
+        "mmsi": 311001844,
+        "name": "RAYHON SAILING",
+        "sog": 12.8,
+        "cog": 79.0,
+        "heading": 80,
+        "timestamp": "1798580800692"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.442217,
+          60.277002
+        ]
+      },
+      "properties": {
+        "mmsi": 230060890,
+        "name": "PILOT L150",
+        "sog": 9.2,
+        "cog": 89.6,
+        "heading": 86,
+        "timestamp": "1798580802120"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.9742,
+          60.1053
+        ]
+      },
+      "properties": {
+        "mmsi": 230125940,
+        "name": "PILOT L140",
+        "sog": 0.0,
+        "cog": 233.4,
+        "heading": 15,
+        "timestamp": "1798580795161"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.765213,
+          59.44378
+        ]
+      },
+      "properties": {
+        "mmsi": 276861000,
+        "name": "HELIOS",
         "sog": 0.1,
-        "cog": 235.2,
-        "heading": 319,
-        "timestamp": "1798580355317"
+        "cog": 330.6,
+        "heading": 255,
+        "timestamp": "1798580805185"
       }
     },
     {
@@ -1482,17 +2184,35 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.921272,
-          60.42807
+          24.68104,
+          59.654698
         ]
       },
       "properties": {
-        "mmsi": 259272000,
-        "name": "HAVSTRAUM",
+        "mmsi": 276829000,
+        "name": "MEGASTAR",
+        "sog": 21.0,
+        "cog": 191.2,
+        "heading": 195,
+        "timestamp": "1798580807439"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.969573,
+          60.16884
+        ]
+      },
+      "properties": {
+        "mmsi": 230111080,
+        "name": "MT1304",
         "sog": 0.0,
-        "cog": 315.8,
-        "heading": 124,
-        "timestamp": "1798580367958"
+        "cog": 178.2,
+        "heading": 113,
+        "timestamp": "1798580797663"
       }
     },
     {
@@ -1500,97 +2220,7 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.98006,
-          60.167405
-        ]
-      },
-      "properties": {
-        "mmsi": 230112370,
-        "name": "HESSU",
-        "sog": 0.0,
-        "cog": 339.6,
-        "heading": 225,
-        "timestamp": "1798580367874"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          25.791273,
-          59.844978
-        ]
-      },
-      "properties": {
-        "mmsi": 538012490,
-        "name": "XIN HAI TONG 62",
-        "sog": 0.4,
-        "cog": 137.7,
-        "heading": 238,
-        "timestamp": "1798580371553"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          25.01232,
-          59.637237
-        ]
-      },
-      "properties": {
-        "mmsi": 276810000,
-        "name": "WRANGO",
-        "sog": 0.0,
-        "cog": 153.3,
-        "heading": 290,
-        "timestamp": "1798580372755"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          24.719547,
-          59.457598
-        ]
-      },
-      "properties": {
-        "mmsi": 276756000,
-        "name": "AHTO 28",
-        "sog": 0.0,
-        "cog": 170.2,
-        "heading": 34,
-        "timestamp": "1798580376541"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          26.443702,
-          60.25725
-        ]
-      },
-      "properties": {
-        "mmsi": 256882000,
-        "name": "CMA CGM RUNDALE",
-        "sog": 6.3,
-        "cog": 217.5,
-        "heading": 213,
-        "timestamp": "1798580399125"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          26.916992,
+          26.917007,
           60.43739
         ]
       },
@@ -1600,205 +2230,7 @@
         "sog": 0.0,
         "cog": 40.1,
         "heading": 73,
-        "timestamp": "1798580398740"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          26.412665,
-          59.960258
-        ]
-      },
-      "properties": {
-        "mmsi": 273354680,
-        "name": "SOFIA",
-        "sog": 8.2,
-        "cog": 74.1,
-        "heading": 72,
-        "timestamp": "1798580400501"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          24.983887,
-          60.149322
-        ]
-      },
-      "properties": {
-        "mmsi": 230108610,
-        "name": "SUOKKI",
-        "sog": 0.0,
-        "cog": 308.3,
-        "heading": 212,
-        "timestamp": "1798580401404"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          25.552158,
-          60.310973
-        ]
-      },
-      "properties": {
-        "mmsi": 230286000,
-        "name": "ESKO",
-        "sog": 0.0,
-        "cog": 313.1,
-        "heading": 182,
-        "timestamp": "1798580403932"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          24.029783,
-          59.745392
-        ]
-      },
-      "properties": {
-        "mmsi": 249537000,
-        "name": "ECO KHAMSIN",
-        "sog": 9.8,
-        "cog": 251.1,
-        "heading": 252,
-        "timestamp": "1798580407444"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          26.619515,
-          59.988595
-        ]
-      },
-      "properties": {
-        "mmsi": 636021971,
-        "name": "YEDITEPE",
-        "sog": 11.4,
-        "cog": 76.3,
-        "heading": 76,
-        "timestamp": "1798580407486"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          24.972755,
-          60.169458
-        ]
-      },
-      "properties": {
-        "mmsi": 230290000,
-        "name": "URHO",
-        "sog": 0.0,
-        "cog": 356.3,
-        "heading": 243,
-        "timestamp": "1798580358718"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          26.945938,
-          60.486827
-        ]
-      },
-      "properties": {
-        "mmsi": 230697000,
-        "name": "FINNECO II",
-        "sog": 0.0,
-        "cog": 164.0,
-        "heading": 156,
-        "timestamp": "1798580383146"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          26.949153,
-          60.482753
-        ]
-      },
-      "properties": {
-        "mmsi": 246456000,
-        "name": "SLOTERGRACHT",
-        "sog": 0.0,
-        "cog": 276.4,
-        "heading": 154,
-        "timestamp": "1798580386546"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          25.60716,
-          59.83552
-        ]
-      },
-      "properties": {
-        "mmsi": 246133000,
-        "name": "CORAL NORDIC",
-        "sog": 0.5,
-        "cog": 130.1,
-        "heading": 215,
-        "timestamp": "1798580393227"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          24.652902,
-          59.461458
-        ]
-      },
-      "properties": {
-        "mmsi": 246598000,
-        "name": "BEATRIX",
-        "sog": 0.0,
-        "cog": 37.7,
-        "heading": 120,
-        "timestamp": "1798580394216"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          24.697288,
-          59.693427
-        ]
-      },
-      "properties": {
-        "mmsi": 276829000,
-        "name": "MEGASTAR",
-        "sog": 21.0,
-        "cog": 191.1,
-        "heading": 194,
-        "timestamp": "1798580401543"
+        "timestamp": "1798580798886"
       }
     },
     {
@@ -1816,7 +2248,7 @@
         "sog": 0.0,
         "cog": 0.0,
         "heading": 511,
-        "timestamp": "1798580401212"
+        "timestamp": "1798580800481"
       }
     },
     {
@@ -1824,458 +2256,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.973947,
-          60.104983
-        ]
-      },
-      "properties": {
-        "mmsi": 230091080,
-        "name": "PILOT L153",
-        "sog": 0.0,
-        "cog": 166.0,
-        "heading": 165,
-        "timestamp": "1798580401212"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          24.857538,
-          59.903073
-        ]
-      },
-      "properties": {
-        "mmsi": 276859000,
-        "name": "MYSTAR",
-        "sog": 22.2,
-        "cog": 14.9,
-        "heading": 13,
-        "timestamp": "1798580405538"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          26.963903,
-          60.460727
-        ]
-      },
-      "properties": {
-        "mmsi": 230991258,
-        "name": "TEKLA I",
-        "sog": 0.0,
-        "cog": 360.0,
-        "heading": 511,
-        "timestamp": "1798580403741"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          24.701228,
-          59.455897
-        ]
-      },
-      "properties": {
-        "mmsi": 276342000,
-        "name": "VIIKING",
-        "sog": 0.0,
-        "cog": 343.7,
-        "heading": 511,
-        "timestamp": "1798580403890"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          26.91586,
-          60.437248
-        ]
-      },
-      "properties": {
-        "mmsi": 230992970,
-        "name": "VIIKARI",
-        "sog": 0.0,
-        "cog": 200.6,
-        "heading": 253,
-        "timestamp": "1798580404396"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          25.216517,
-          60.205387
-        ]
-      },
-      "properties": {
-        "mmsi": 305654000,
-        "name": "ALEXANDER B",
-        "sog": 5.4,
-        "cog": 322.7,
-        "heading": 321,
-        "timestamp": "1798580404269"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          26.284495,
-          60.143375
-        ]
-      },
-      "properties": {
-        "mmsi": 230663000,
-        "name": "EEVA VG",
-        "sog": 11.2,
-        "cog": 227.2,
-        "heading": 227,
-        "timestamp": "1798580403848"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          26.443703,
-          60.26557
-        ]
-      },
-      "properties": {
-        "mmsi": 230060890,
-        "name": "PILOT L150",
-        "sog": 9.8,
-        "cog": 321.0,
-        "heading": 315,
-        "timestamp": "1798580403805"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          24.723783,
-          59.523265
-        ]
-      },
-      "properties": {
-        "mmsi": 230628000,
-        "name": "FINLANDIA",
-        "sog": 20.8,
-        "cog": 159.4,
-        "heading": 161,
-        "timestamp": "1798580405285"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          26.458645,
-          60.108028
-        ]
-      },
-      "properties": {
-        "mmsi": 305014400,
-        "name": "AURUM",
-        "sog": 11.6,
-        "cog": 208.6,
-        "heading": 209,
-        "timestamp": "1798580405082"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          25.541028,
-          59.901522
-        ]
-      },
-      "properties": {
-        "mmsi": 273217520,
-        "name": "G ROSSINI",
-        "sog": 10.4,
-        "cog": 257.8,
-        "heading": 256,
-        "timestamp": "1798580405124"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          24.718208,
-          59.457647
-        ]
-      },
-      "properties": {
-        "mmsi": 276797000,
-        "name": "AHTO-29",
-        "sog": 0.1,
-        "cog": 34.0,
-        "heading": 303,
-        "timestamp": "1798580407229"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          25.012887,
-          60.110403
-        ]
-      },
-      "properties": {
-        "mmsi": 230125910,
-        "name": "PILOT L-139",
-        "sog": 8.6,
-        "cog": 256.2,
-        "heading": 259,
-        "timestamp": "1798580406761"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          25.96314,
-          59.891967
-        ]
-      },
-      "properties": {
-        "mmsi": 636022330,
-        "name": "LODESTAR CAPELLA",
-        "sog": 13.8,
-        "cog": 71.9,
-        "heading": 73,
-        "timestamp": "1798580398358"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          24.6532,
-          59.743067
-        ]
-      },
-      "properties": {
-        "mmsi": 538011977,
-        "name": "AGIA IRINI",
-        "sog": 13.8,
-        "cog": 78.0,
-        "heading": 79,
-        "timestamp": "1798580398994"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          26.1698,
-          60.261383
-        ]
-      },
-      "properties": {
-        "mmsi": 230025450,
-        "name": "JACOB",
-        "sog": 5.2,
-        "cog": 256.8,
-        "heading": 254,
-        "timestamp": "1798580404900"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          26.263553,
-          59.982708
-        ]
-      },
-      "properties": {
-        "mmsi": 525121121,
-        "name": "STAR HAWK",
-        "sog": 12.0,
-        "cog": 257.7,
-        "heading": 259,
-        "timestamp": "1798580407178"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          26.257475,
-          60.411723
-        ]
-      },
-      "properties": {
-        "mmsi": 244780000,
-        "name": "LADY DIANA",
-        "sog": 0.0,
-        "cog": 269.8,
-        "heading": 177,
-        "timestamp": "1798580407665"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          26.917737,
-          60.437523
-        ]
-      },
-      "properties": {
-        "mmsi": 276858000,
-        "name": "SELENE",
-        "sog": 0.0,
-        "cog": 315.6,
-        "heading": 76,
-        "timestamp": "1798580401085"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          24.256508,
-          59.699877
-        ]
-      },
-      "properties": {
-        "mmsi": 248387000,
-        "name": "PRINCESS NATALI",
-        "sog": 12.0,
-        "cog": 74.7,
-        "heading": 74,
-        "timestamp": "1798580401043"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          24.40767,
-          59.723522
-        ]
-      },
-      "properties": {
-        "mmsi": 311001844,
-        "name": "RAYHON SAILING",
-        "sog": 12.8,
-        "cog": 78.0,
-        "heading": 80,
-        "timestamp": "1798580400764"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          26.20953,
-          59.95954
-        ]
-      },
-      "properties": {
-        "mmsi": 341432002,
-        "name": "MULTIMARE",
-        "sog": 8.6,
-        "cog": 77.3,
-        "heading": 75,
-        "timestamp": "1798580401637"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          24.703165,
-          59.457567
-        ]
-      },
-      "properties": {
-        "mmsi": 276835000,
-        "name": "TORVIK",
-        "sog": 0.0,
-        "cog": 16.1,
-        "heading": 511,
-        "timestamp": "1798580402009"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          26.963757,
-          60.460293
-        ]
-      },
-      "properties": {
-        "mmsi": 230942840,
-        "name": "OTAVA",
-        "sog": 0.0,
-        "cog": 92.0,
-        "heading": 186,
-        "timestamp": "1798580402139"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          25.990493,
-          59.84424
-        ]
-      },
-      "properties": {
-        "mmsi": 314001015,
-        "name": "DERIN",
-        "sog": 0.0,
-        "cog": 290.6,
-        "heading": 241,
-        "timestamp": "1798580402009"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          26.91681,
-          60.437453
+          26.916815,
+          60.437448
         ]
       },
       "properties": {
@@ -2284,7 +2266,7 @@
         "sog": 0.0,
         "cog": 179.0,
         "heading": 74,
-        "timestamp": "1798580405844"
+        "timestamp": "1798580804878"
       }
     },
     {
@@ -2292,17 +2274,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.76521,
-          59.443765
+          24.5974,
+          59.810247
         ]
       },
       "properties": {
-        "mmsi": 276861000,
-        "name": "HELIOS",
-        "sog": 0.0,
-        "cog": 330.6,
+        "mmsi": 230687000,
+        "name": "JAARLI",
+        "sog": 14.5,
+        "cog": 256.4,
         "heading": 256,
-        "timestamp": "1798580406211"
+        "timestamp": "1798580804797"
       }
     },
     {
@@ -2310,35 +2292,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          25.217117,
-          60.204943
+          25.00081,
+          59.50215
         ]
       },
       "properties": {
-        "mmsi": 276718000,
-        "name": "CASTOR",
-        "sog": 5.5,
-        "cog": 324.6,
-        "heading": 320,
-        "timestamp": "1798580406274"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          25.552223,
-          60.310522
-        ]
-      },
-      "properties": {
-        "mmsi": 230947000,
-        "name": "AHTI",
+        "mmsi": 304717000,
+        "name": "HAV TUNA",
         "sog": 0.0,
-        "cog": 329.3,
-        "heading": 180,
-        "timestamp": "1798580407444"
+        "cog": 207.0,
+        "heading": 138,
+        "timestamp": "1798580805403"
       }
     },
     {
@@ -2346,17 +2310,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          25.192653,
-          60.209793
+          26.220522,
+          59.977443
         ]
       },
       "properties": {
-        "mmsi": 230685000,
-        "name": "FINBO CARGO",
-        "sog": 0.0,
-        "cog": 290.2,
-        "heading": 230,
-        "timestamp": "1798580406761"
+        "mmsi": 525121121,
+        "name": "STAR HAWK",
+        "sog": 11.9,
+        "cog": 255.6,
+        "heading": 257,
+        "timestamp": "1798580806110"
       }
     },
     {
@@ -2364,17 +2328,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.078182,
-          59.334878
+          24.382782,
+          59.70655
         ]
       },
       "properties": {
-        "mmsi": 276752000,
-        "name": "AHTO 27",
-        "sog": 0.0,
-        "cog": 143.1,
-        "heading": 90,
-        "timestamp": "1798580062733"
+        "mmsi": 210533000,
+        "name": "LARISSA B",
+        "sog": 11.4,
+        "cog": 76.2,
+        "heading": 77,
+        "timestamp": "1798580807527"
       }
     },
     {
@@ -2382,17 +2346,53 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          25.579768,
-          60.336205
+          26.660843,
+          59.993075
+        ]
+      },
+      "properties": {
+        "mmsi": 636021971,
+        "name": "YEDITEPE",
+        "sog": 11.5,
+        "cog": 84.5,
+        "heading": 88,
+        "timestamp": "1798580806837"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.974332,
+          60.482823
+        ]
+      },
+      "properties": {
+        "mmsi": 245266000,
+        "name": "LADY MENNA",
+        "sog": 0.0,
+        "cog": 325.7,
+        "heading": 161,
+        "timestamp": "1798580808661"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.579548,
+          60.336092
         ]
       },
       "properties": {
         "mmsi": 230022910,
         "name": "MT2307",
-        "sog": 0.4,
-        "cog": 189.7,
+        "sog": 0.1,
+        "cog": 224.3,
         "heading": 511,
-        "timestamp": "1798580136201"
+        "timestamp": "1798580655566"
       }
     },
     {
@@ -2400,7 +2400,7 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.76758,
+          24.767573,
           59.441775
         ]
       },
@@ -2408,9 +2408,9 @@
         "mmsi": 299999999,
         "name": "TESTSHIP",
         "sog": 0.0,
-        "cog": 329.1,
-        "heading": 199,
-        "timestamp": "1798580163779"
+        "cog": 3.0,
+        "heading": 194,
+        "timestamp": "1798580522218"
       }
     },
     {
@@ -2419,16 +2419,16 @@
         "type": "Point",
         "coordinates": [
           24.721152,
-          59.459093
+          59.459087
         ]
       },
       "properties": {
         "mmsi": 276014100,
         "name": "SINILIND",
-        "sog": 0.0,
+        "sog": 0.1,
         "cog": 360.0,
         "heading": 511,
-        "timestamp": "1798580284137"
+        "timestamp": "1798580643473"
       }
     },
     {
@@ -2436,8 +2436,26 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.923718,
-          60.161297
+          24.65007,
+          59.462473
+        ]
+      },
+      "properties": {
+        "mmsi": 210056000,
+        "name": "ZIRCONE",
+        "sog": 0.0,
+        "cog": 26.0,
+        "heading": 511,
+        "timestamp": "1798580508957"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.92372,
+          60.161288
         ]
       },
       "properties": {
@@ -2446,7 +2464,7 @@
         "sog": 0.0,
         "cog": 0.1,
         "heading": 316,
-        "timestamp": "1798580333782"
+        "timestamp": "1798580693376"
       }
     },
     {
@@ -2454,17 +2472,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.64768,
-          59.464542
+          24.647708,
+          59.464545
         ]
       },
       "properties": {
         "mmsi": 246830000,
         "name": "ALAMOSBORG",
         "sog": 0.0,
-        "cog": 90.8,
+        "cog": 211.9,
         "heading": 1,
-        "timestamp": "1798580334558"
+        "timestamp": "1798580694421"
       }
     },
     {
@@ -2472,17 +2490,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.035192,
-          59.8416
+          26.036045,
+          59.841125
         ]
       },
       "properties": {
         "mmsi": 271002569,
         "name": "ULUSOY-9",
         "sog": 0.1,
-        "cog": 297.6,
-        "heading": 208,
-        "timestamp": "1798580335848"
+        "cog": 168.4,
+        "heading": 259,
+        "timestamp": "1798580697520"
       }
     },
     {
@@ -2490,8 +2508,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.248727,
-          60.41991
+          26.248732,
+          60.419898
         ]
       },
       "properties": {
@@ -2499,8 +2517,8 @@
         "name": "MERITUULI",
         "sog": 0.0,
         "cog": 102.9,
-        "heading": 283,
-        "timestamp": "1798580340781"
+        "heading": 285,
+        "timestamp": "1798580699970"
       }
     },
     {
@@ -2508,8 +2526,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.65861,
-          59.4586
+          24.65859,
+          59.458633
         ]
       },
       "properties": {
@@ -2518,7 +2536,7 @@
         "sog": 0.0,
         "cog": 360.0,
         "heading": 212,
-        "timestamp": "1798580269947"
+        "timestamp": "1798580640106"
       }
     },
     {
@@ -2526,8 +2544,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.666942,
-          59.454857
+          24.666935,
+          59.454887
         ]
       },
       "properties": {
@@ -2536,7 +2554,7 @@
         "sog": 0.0,
         "cog": 344.0,
         "heading": 320,
-        "timestamp": "1798580333906"
+        "timestamp": "1798580694845"
       }
     },
     {
@@ -2544,17 +2562,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.961448,
-          60.170895
+          24.961408,
+          60.170953
         ]
       },
       "properties": {
         "mmsi": 230108270,
         "name": "VALBORG",
-        "sog": 0.0,
-        "cog": 29.0,
+        "sog": 0.1,
+        "cog": 160.0,
         "heading": 511,
-        "timestamp": "1798580337585"
+        "timestamp": "1798580697520"
       }
     },
     {
@@ -2562,8 +2580,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.70237,
-          59.456383
+          24.702388,
+          59.456385
         ]
       },
       "properties": {
@@ -2572,7 +2590,7 @@
         "sog": 0.0,
         "cog": 0.0,
         "heading": 511,
-        "timestamp": "1798580373376"
+        "timestamp": "1798580733837"
       }
     },
     {
@@ -2580,17 +2598,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          25.000335,
-          59.522687
+          25.000298,
+          59.522722
         ]
       },
       "properties": {
         "mmsi": 374357000,
         "name": "ARINA",
         "sog": 0.4,
-        "cog": 138.4,
-        "heading": 228,
-        "timestamp": "1798580377610"
+        "cog": 320.6,
+        "heading": 231,
+        "timestamp": "1798580739519"
       }
     },
     {
@@ -2598,8 +2616,26 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.07933,
-          59.334858
+          24.974548,
+          60.170088
+        ]
+      },
+      "properties": {
+        "mmsi": 230251000,
+        "name": "KONTIO",
+        "sog": 0.0,
+        "cog": 185.2,
+        "heading": 244,
+        "timestamp": "1798580791957"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.079345,
+          59.33486
         ]
       },
       "properties": {
@@ -2607,8 +2643,8 @@
         "name": "PALLAS",
         "sog": 0.0,
         "cog": 10.2,
-        "heading": 91,
-        "timestamp": "1798580073368"
+        "heading": 88,
+        "timestamp": "1798580793717"
       }
     },
     {
@@ -2616,35 +2652,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.97449,
-          60.170102
-        ]
-      },
-      "properties": {
-        "mmsi": 230251000,
-        "name": "KONTIO",
-        "sog": 0.0,
-        "cog": 183.4,
-        "heading": 244,
-        "timestamp": "1798580251274"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          24.71092,
-          59.458437
+          24.710918,
+          59.458438
         ]
       },
       "properties": {
         "mmsi": 275304000,
         "name": "ROMANTIKA",
         "sog": 0.0,
-        "cog": 197.5,
+        "cog": 186.4,
         "heading": 254,
-        "timestamp": "1798580254199"
+        "timestamp": "1798580794667"
       }
     },
     {
@@ -2652,8 +2670,26 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.717132,
-          59.458423
+          26.11975,
+          59.882618
+        ]
+      },
+      "properties": {
+        "mmsi": 572142220,
+        "name": "SPICA",
+        "sog": 0.4,
+        "cog": 299.3,
+        "heading": 268,
+        "timestamp": "1798580795652"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.717133,
+          59.458407
         ]
       },
       "properties": {
@@ -2662,7 +2698,7 @@
         "sog": 0.0,
         "cog": 360.0,
         "heading": 208,
-        "timestamp": "1798580257079"
+        "timestamp": "1798580795821"
       }
     },
     {
@@ -2670,35 +2706,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.118692,
-          59.883557
-        ]
-      },
-      "properties": {
-        "mmsi": 572142220,
-        "name": "SPICA",
-        "sog": 0.7,
-        "cog": 153.0,
-        "heading": 205,
-        "timestamp": "1798580256742"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          24.673018,
-          59.450422
+          24.672993,
+          59.450447
         ]
       },
       "properties": {
         "mmsi": 276865000,
         "name": "MAMMUT",
         "sog": 0.0,
-        "cog": 254.3,
+        "cog": 167.5,
         "heading": 130,
-        "timestamp": "1798580196808"
+        "timestamp": "1798580558371"
       }
     },
     {
@@ -2706,17 +2724,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.050438,
-          59.8577
+          26.050037,
+          59.858127
         ]
       },
       "properties": {
         "mmsi": 248550000,
         "name": "PERTH I",
-        "sog": 0.6,
-        "cog": 331.6,
-        "heading": 247,
-        "timestamp": "1798580331966"
+        "sog": 0.5,
+        "cog": 344.2,
+        "heading": 226,
+        "timestamp": "1798580509059"
       }
     },
     {
@@ -2724,53 +2742,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.648622,
-          59.459652
-        ]
-      },
-      "properties": {
-        "mmsi": 276482000,
-        "name": "VIGRI",
-        "sog": 0.0,
-        "cog": 0.0,
-        "heading": 511,
-        "timestamp": "1798580139012"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          24.929127,
-          60.159092
-        ]
-      },
-      "properties": {
-        "mmsi": 230941190,
-        "name": "S/S TURSO",
-        "sog": 0.0,
-        "cog": 43.0,
-        "heading": 511,
-        "timestamp": "1798580334473"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          24.815973,
-          59.499425
+          24.816003,
+          59.499393
         ]
       },
       "properties": {
         "mmsi": 276306000,
         "name": "IKLA",
         "sog": 0.0,
-        "cog": 89.5,
-        "heading": 137,
-        "timestamp": "1798580335040"
+        "cog": 70.0,
+        "heading": 138,
+        "timestamp": "1798580517256"
       }
     },
     {
@@ -2778,17 +2760,35 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.922448,
-          60.160713
+          24.929107,
+          60.159078
+        ]
+      },
+      "properties": {
+        "mmsi": 230941190,
+        "name": "S/S TURSO",
+        "sog": 0.0,
+        "cog": 326.8,
+        "heading": 511,
+        "timestamp": "1798580694661"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.922442,
+          60.160712
         ]
       },
       "properties": {
         "mmsi": 230955000,
         "name": "CARMEL",
         "sog": 0.0,
-        "cog": 63.9,
+        "cog": 157.4,
         "heading": 174,
-        "timestamp": "1798580341654"
+        "timestamp": "1798580702891"
       }
     },
     {
@@ -2796,8 +2796,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.705723,
-          59.458943
+          24.705652,
+          59.45897
         ]
       },
       "properties": {
@@ -2806,7 +2806,7 @@
         "sog": 0.0,
         "cog": 36.1,
         "heading": 108,
-        "timestamp": "1798580345660"
+        "timestamp": "1798580706188"
       }
     },
     {
@@ -2814,17 +2814,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.970648,
-          60.16888
+          24.970515,
+          60.168883
         ]
       },
       "properties": {
         "mmsi": 276781000,
         "name": "SEKTORI",
         "sog": 0.0,
-        "cog": 317.0,
+        "cog": 0.0,
         "heading": 244,
-        "timestamp": "1798580395510"
+        "timestamp": "1798580755219"
       }
     },
     {
@@ -2832,8 +2832,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.773897,
-          59.44898
+          24.773905,
+          59.44896
         ]
       },
       "properties": {
@@ -2842,7 +2842,7 @@
         "sog": 0.0,
         "cog": 0.0,
         "heading": 102,
-        "timestamp": "1798580398891"
+        "timestamp": "1798580759110"
       }
     },
     {
@@ -2850,8 +2850,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.254575,
-          60.413908
+          26.25454,
+          60.413887
         ]
       },
       "properties": {
@@ -2859,8 +2859,8 @@
         "name": "POLARIS",
         "sog": 0.0,
         "cog": 266.5,
-        "heading": 327,
-        "timestamp": "1798580345852"
+        "heading": 325,
+        "timestamp": "1798580705295"
       }
     },
     {
@@ -2868,17 +2868,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.719348,
-          59.457443
+          24.719343,
+          59.457453
         ]
       },
       "properties": {
         "mmsi": 276799000,
         "name": "AHTO-02",
         "sog": 0.0,
-        "cog": 232.9,
-        "heading": 217,
-        "timestamp": "1798580361970"
+        "cog": 207.4,
+        "heading": 218,
+        "timestamp": "1798580722996"
       }
     },
     {
@@ -2886,17 +2886,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.921235,
-          59.97003
+          24.92143,
+          59.96963
         ]
       },
       "properties": {
         "mmsi": 255806452,
         "name": "NORDIC ISTRIA",
-        "sog": 0.4,
-        "cog": 329.9,
-        "heading": 236,
-        "timestamp": "1798580363385"
+        "sog": 0.5,
+        "cog": 143.8,
+        "heading": 234,
+        "timestamp": "1798580723338"
       }
     },
     {
@@ -2904,17 +2904,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          25.911628,
-          59.855115
+          25.910797,
+          59.855467
         ]
       },
       "properties": {
         "mmsi": 538010428,
         "name": "ARUNA NAZIK",
-        "sog": 0.4,
-        "cog": 126.6,
-        "heading": 245,
-        "timestamp": "1798580365949"
+        "sog": 0.6,
+        "cog": 323.2,
+        "heading": 255,
+        "timestamp": "1798580727663"
       }
     },
     {
@@ -2922,8 +2922,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          25.552907,
-          60.309657
+          25.55291,
+          60.309653
         ]
       },
       "properties": {
@@ -2932,7 +2932,7 @@
         "sog": 0.0,
         "cog": 227.6,
         "heading": 180,
-        "timestamp": "1798580367161"
+        "timestamp": "1798580728315"
       }
     },
     {
@@ -2940,17 +2940,89 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.057217,
-          59.877718
+          26.906093,
+          60.423227
+        ]
+      },
+      "properties": {
+        "mmsi": 244742000,
+        "name": "EXPERT",
+        "sog": 0.0,
+        "cog": 214.1,
+        "heading": 319,
+        "timestamp": "1798580723338"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.963317,
+          59.866628
+        ]
+      },
+      "properties": {
+        "mmsi": 636023257,
+        "name": "SEA FIGHTER",
+        "sog": 0.4,
+        "cog": 154.2,
+        "heading": 214,
+        "timestamp": "1798580725503"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.93952,
+          59.497847
+        ]
+      },
+      "properties": {
+        "mmsi": 276809000,
+        "name": "ATLAS",
+        "sog": 0.0,
+        "cog": 82.7,
+        "heading": 298,
+        "timestamp": "1798580741208"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.972537,
+          60.169673
+        ]
+      },
+      "properties": {
+        "mmsi": 230289000,
+        "name": "SISU",
+        "sog": 0.1,
+        "cog": 0.0,
+        "heading": 511,
+        "timestamp": "1798580764733"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.056893,
+          59.877908
         ]
       },
       "properties": {
         "mmsi": 352004840,
         "name": "MESTRAL",
-        "sog": 0.1,
-        "cog": 127.2,
+        "sog": 0.2,
+        "cog": 334.9,
         "heading": 236,
-        "timestamp": "1798580234064"
+        "timestamp": "1798580772914"
       }
     },
     {
@@ -2958,7 +3030,7 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.975158,
+          24.975195,
           60.169717
         ]
       },
@@ -2968,7 +3040,7 @@
         "sog": 0.0,
         "cog": 0.0,
         "heading": 242,
-        "timestamp": "1798580245499"
+        "timestamp": "1798580786286"
       }
     },
     {
@@ -2976,89 +3048,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.90616,
-          60.42327
-        ]
-      },
-      "properties": {
-        "mmsi": 244742000,
-        "name": "EXPERT",
-        "sog": 0.0,
-        "cog": 214.1,
-        "heading": 319,
-        "timestamp": "1798580363180"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          25.963243,
-          59.866828
-        ]
-      },
-      "properties": {
-        "mmsi": 636023257,
-        "name": "SEA FIGHTER",
-        "sog": 0.2,
-        "cog": 322.7,
-        "heading": 226,
-        "timestamp": "1798580365544"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          24.939558,
-          59.497835
-        ]
-      },
-      "properties": {
-        "mmsi": 276809000,
-        "name": "ATLAS",
-        "sog": 0.0,
-        "cog": 82.7,
-        "heading": 298,
-        "timestamp": "1798580381019"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          24.972557,
-          60.169667
-        ]
-      },
-      "properties": {
-        "mmsi": 230289000,
-        "name": "SISU",
-        "sog": 0.1,
-        "cog": 0.0,
-        "heading": 511,
-        "timestamp": "1798580405040"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          26.945612,
-          60.477807
+          26.945603,
+          60.477817
         ]
       },
       "properties": {
         "mmsi": 230245000,
         "name": "FENNICA",
         "sog": 0.0,
-        "cog": 200.8,
+        "cog": 92.1,
         "heading": 295,
-        "timestamp": "1798580231200"
+        "timestamp": "1798580769903"
       }
     },
     {
@@ -3074,63 +3074,9 @@
         "mmsi": 230252000,
         "name": "OTSO",
         "sog": 0.0,
-        "cog": 332.5,
+        "cog": 146.4,
         "heading": 243,
-        "timestamp": "1798580232334"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          26.259338,
-          60.408882
-        ]
-      },
-      "properties": {
-        "mmsi": 230091450,
-        "name": "KALKKE",
-        "sog": 0.0,
-        "cog": 281.5,
-        "heading": 144,
-        "timestamp": "1798580239828"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          24.983403,
-          60.145993
-        ]
-      },
-      "properties": {
-        "mmsi": 230169030,
-        "name": "RODNY",
-        "sog": 0.0,
-        "cog": 360.0,
-        "heading": 142,
-        "timestamp": "1798580394026"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          26.26111,
-          60.402882
-        ]
-      },
-      "properties": {
-        "mmsi": 230992690,
-        "name": "GRISSLAN",
-        "sog": 0.0,
-        "cog": 246.4,
-        "heading": 30,
-        "timestamp": "1798580394026"
+        "timestamp": "1798580772584"
       }
     },
     {
@@ -3139,16 +3085,16 @@
         "type": "Point",
         "coordinates": [
           24.965002,
-          60.169658
+          60.16966
         ]
       },
       "properties": {
         "mmsi": 230298000,
         "name": "MUIKKU",
         "sog": 0.0,
-        "cog": 224.8,
+        "cog": 182.9,
         "heading": 511,
-        "timestamp": "1798580256657"
+        "timestamp": "1798580796245"
       }
     }
   ]
