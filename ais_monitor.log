@@ -318182,3 +318182,13 @@
 2026-12-30 03:14:33,535 - INFO - Saved positions, cleaned 170 old records
 2026-12-30 03:14:33,551 - INFO - Exported GeoJSON to out (trails: 184)
 2026-12-30 03:14:33,552 - INFO - No breaches detected
+2026-12-30 03:23:58,748 - INFO - Loaded geofence: piiratud
+2026-12-30 03:23:58,760 - INFO - Database ready: /home/runner/work/keri-ais-monitor/keri-ais-monitor/ais_trails.db
+2026-12-30 03:23:58,760 - INFO - --- Starting check ---
+2026-12-30 03:23:58,760 - INFO - Fetching vessel metadata...
+2026-12-30 03:23:58,870 - INFO - Loaded metadata for 743 vessels
+2026-12-30 03:23:58,870 - INFO - Fetching AIS data...
+2026-12-30 03:23:58,950 - INFO - Found 175 vessels in Gulf of Finland
+2026-12-30 03:23:58,954 - WARNING - BREACH: FEED RANA (MMSI 257035870) in restricted area (speed: 9.0 knots)
+2026-12-30 03:23:58,970 - INFO - Exported GeoJSON to out (trails: 185)
+2026-12-30 03:23:59,719 - INFO - Alert sent for MMSI 257035870
