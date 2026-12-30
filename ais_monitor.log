@@ -319150,3 +319150,14 @@
 2026-12-30 15:23:53,496 - INFO - Found 180 vessels in Gulf of Finland
 2026-12-30 15:23:53,531 - INFO - Exported GeoJSON to out (trails: 192)
 2026-12-30 15:23:53,531 - INFO - No breaches detected
+2026-12-30 15:29:35,119 - INFO - Loaded geofence: piiratud
+2026-12-30 15:29:35,122 - INFO - Database ready: /home/runner/work/keri-ais-monitor/keri-ais-monitor/ais_trails.db
+2026-12-30 15:29:35,122 - INFO - --- Starting check ---
+2026-12-30 15:29:35,122 - INFO - Fetching vessel metadata...
+2026-12-30 15:29:35,240 - INFO - Loaded metadata for 764 vessels
+2026-12-30 15:29:35,241 - INFO - Fetching AIS data...
+2026-12-30 15:29:35,481 - INFO - Found 179 vessels in Gulf of Finland
+2026-12-30 15:29:35,538 - INFO - Saved positions, cleaned 186 old records
+2026-12-30 15:29:35,538 - WARNING - BREACH: SWE-TRADER (MMSI 212179000) in restricted area (speed: 11.0 knots)
+2026-12-30 15:29:35,588 - INFO - Exported GeoJSON to out (trails: 193)
+2026-12-30 15:29:36,504 - INFO - Alert sent for MMSI 212179000
