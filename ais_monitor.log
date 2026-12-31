@@ -320887,3 +320887,14 @@
 2026-12-31 12:42:23,348 - INFO - Saved positions, cleaned 166 old records
 2026-12-31 12:42:23,367 - INFO - Exported GeoJSON to out (trails: 175)
 2026-12-31 12:42:23,367 - INFO - No breaches detected
+2026-12-31 12:48:26,688 - INFO - Loaded geofence: piiratud
+2026-12-31 12:48:26,701 - INFO - Database ready: /home/runner/work/keri-ais-monitor/keri-ais-monitor/ais_trails.db
+2026-12-31 12:48:26,701 - INFO - --- Starting check ---
+2026-12-31 12:48:26,701 - INFO - Fetching vessel metadata...
+2026-12-31 12:48:26,949 - INFO - Loaded metadata for 752 vessels
+2026-12-31 12:48:26,950 - INFO - Fetching AIS data...
+2026-12-31 12:48:27,163 - INFO - Found 166 vessels in Gulf of Finland
+2026-12-31 12:48:27,177 - INFO - Saved positions, cleaned 166 old records
+2026-12-31 12:48:27,178 - WARNING - BREACH: DALARNA (MMSI 210021000) in restricted area (speed: 10.8 knots)
+2026-12-31 12:48:27,198 - INFO - Exported GeoJSON to out (trails: 175)
+2026-12-31 12:48:28,142 - INFO - Alert sent for MMSI 210021000
