@@ -324845,3 +324845,13 @@
 2027-01-02 12:26:48,924 - INFO - Saved positions, cleaned 349 old records
 2027-01-02 12:26:49,052 - INFO - Exported GeoJSON to out (trails: 184)
 2027-01-02 12:26:49,052 - INFO - No breaches detected
+2027-01-02 12:33:01,908 - INFO - Loaded geofence: piiratud
+2027-01-02 12:33:01,911 - INFO - Database ready: /home/runner/work/keri-ais-monitor/keri-ais-monitor/ais_trails.db
+2027-01-02 12:33:01,911 - INFO - --- Starting check ---
+2027-01-02 12:33:01,911 - INFO - Fetching vessel metadata...
+2027-01-02 12:33:02,204 - INFO - Loaded metadata for 665 vessels
+2027-01-02 12:33:02,206 - INFO - Fetching AIS data...
+2027-01-02 12:33:02,565 - INFO - Found 164 vessels in Gulf of Finland
+2027-01-02 12:33:02,571 - WARNING - BREACH: SILVA (MMSI 255806247) in restricted area (speed: 11.5 knots)
+2027-01-02 12:33:02,599 - INFO - Exported GeoJSON to out (trails: 184)
+2027-01-02 12:33:03,671 - INFO - Alert sent for MMSI 255806247
